@@ -1,6 +1,6 @@
 ---
 description: Chief Security Officer mode — full-codebase security audit with a prioritized remediation plan
-argument-hint: "[--comprehensive] [--infra|--code|--supply-chain|--owasp] [--diff]"
+argument-hint: "[--comprehensive] [--infra|--code|--supply-chain|--owasp] [--diff] [--sarif <path>]"
 ---
 
 # /cso — Chief Security Officer Audit
@@ -56,6 +56,10 @@ Read CLAUDE.md, README, and key config. Build an explicit mental model: what com
 **Soft gate:** prioritize detected languages, but run a catch-all pass for high-signal patterns (SQL/command injection, hardcoded secrets, SSRF) across all file types — a Python service nested in `ml/` still gets basic coverage.
 
 **Use the Grep tool for all code searches.** The bash blocks below show WHAT to search for, not HOW — do not paste them into a shell, and never truncate results with `| head`.
+
+## Phase 0b: Agent Surface *(always)*
+
+Before the application's surface, census the one most audits miss: what the coding agent itself is configured to do here. List every hook, MCP server, `bin/` entry, vendored third-party skill or plugin, and permission-widening setting in `.claude/**`, `CLAUDE.md`, `.mcp.json` and plugin manifests — then, for each, whether it is pinned and whether anyone recorded an audit. A hook nobody owns runs as every developer who pulls the repository. Run `/skill-audit .claude/` for the detail and carry its verdict into this report.
 
 ## Phase 1: Attack Surface Census
 
@@ -215,6 +219,14 @@ Filter stats: <candidates> scanned → <filtered> excluded → <reported> report
 mkdir -p .claude/reports/security
 ```
 Write the full report to `.claude/reports/security/<YYYY-MM-DD>-<HHMMSS>.md`. If prior reports exist there, add a trend section: match findings by fingerprint (category + file + normalized title) and report Resolved / Persistent / New, with an IMPROVING / DEGRADING / STABLE direction. If `.claude/` is not gitignored, note it — security reports should stay local.
+
+## Machine-readable output (`--sarif <path>`)
+
+Also emit the findings as **SARIF 2.1.0** when asked. A security report nobody opens twice is worth less than findings that land where the team already looks: with `github/codeql-action/upload-sarif`, each finding appears in code scanning, annotated on the pull request, deduplicated across runs, and closed automatically when fixed.
+
+Per result, map: `ruleId` (a stable id per finding class, not per occurrence), `level` (`error` for 🔴, `warning` for 🟡, `note` for 🔵), `message.text`, the physical location with `artifactLocation.uri` relative to the repository root and the `region.startLine`, and `partialFingerprints` so a moved line is not reported as new. Keep the rule metadata (`help`, `fullDescription`) short and actionable — it becomes the text a developer reads at 3pm, not a reviewer at a desk.
+
+Do not emit SARIF for findings that are speculative: the format implies a machine checked something. Unverified items stay in the prose report, labelled as such.
 
 ## Iron Rules
 - **Think like an attacker, report like a defender.** Show the exploit path, then the fix.

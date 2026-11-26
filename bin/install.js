@@ -100,7 +100,7 @@ const GROUPS = {
     'db', 'payments',
   ],
   security: [
-    'auth', 'rgpd',
+    'auth', 'rgpd', 'skill-audit',
   ],
   mobile: [
     'mobile-release',
@@ -514,6 +514,7 @@ function buildSkillRoutingBlock(stack, installedRules, installedCommands) {
     ['Payments & billing', [['payments', '`/payments`']]],
     ['Email & push', [['notifications', '`/notifications`']]],
     ['GDPR/RGPD compliance', [['rgpd', '`/rgpd`']]],
+    ['Vet a skill, plugin, hook or MCP server before installing', [['skill-audit', '`/skill-audit`']]],
     ['AI / LLM features', [['llm', '`/llm`']]],
     ['Feature flags & experiments', [['flags', '`/flags`']]],
     ['Product analytics', [['analytics', '`/analytics`']]],

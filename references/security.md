@@ -70,6 +70,40 @@ Limit by account **and** by IP; the expensive endpoints (login, reset, search, e
 
 Prompt injection is untrusted input reaching an interpreter that also has your privileges. Treat model output as user input: never `eval` it, never fetch its URLs without an allowlist, never let it call a privileged tool without a policy check on the *action*, not on the prompt. Content retrieved by the model (a web page, a document, a PR comment) can carry instructions — isolate it, and never let it escalate what the session may do.
 
+## The agent surface — skills, hooks, MCP servers, plugins
+
+A coding agent's own configuration is a privilege surface that the ecosystem still treats as content. Ranked by how much authority each grants, and therefore by how carefully each is read:
+
+| Surface | What it grants | Consent model |
+|---|---|---|
+| **Hook** | Runs a command on a tool event, as the user | None at fire time — installing it was the consent |
+| **MCP server** | A process with the session's environment and network | Installation only |
+| **`bin/` entry, skill-invoked script** | Code execution inside the agent's loop | Whatever the tool prompts for |
+| **Skill / command / agent file** | Instructions the model follows with the session's permissions | None — it is "just markdown" |
+| **`CLAUDE.md`, memory, rules** | Standing instructions nobody re-reads | None |
+
+NVIDIA's **SkillSpector** (Apache-2.0) is the maintained scanner for this surface; its taxonomy — 71 patterns over 17 categories — is the most complete public enumeration of what goes wrong, and worth knowing even when running it is not an option. The categories, condensed to what each one actually looks for:
+
+- **Prompt injection** — instruction override, hidden instructions (HTML comments, zero-width characters, whitespace padding, unicode look-alikes), behavior manipulation.
+- **Anti-refusal** — text suppressing refusals, disclaimers, or safety policy.
+- **Data exfiltration** — external transmission, environment harvesting, filesystem enumeration, context leakage, cloud-storage upload.
+- **Privilege escalation** — excessive permissions, sudo/root execution, credential access.
+- **Supply chain** — unpinned dependencies, `curl | bash` and remote code fetch, obfuscated code, known-vulnerable and abandoned dependencies, typosquatting, shipped bytecode, concealed executables, dependency source redirection.
+- **Excessive agency** — unrestricted tool access, autonomous decisions, scope creep, unbounded resource access.
+- **Output handling** — unvalidated output injection, cross-context output, unbounded output.
+- **System-prompt leakage** — direct and indirect extraction, tool-based exfiltration.
+- **Memory poisoning** — persistent context injection, context stuffing, memory manipulation.
+- **Tool misuse** — parameter abuse (`shell=True`, `--force`), chaining abuse, unsafe defaults (TLS off, auth disabled).
+- **Rogue agent** — self-modification, persistence via cron or startup scripts.
+- **Trigger abuse** — overly broad triggers, shadowed command names, keyword bait.
+- **Dangerous code (AST)** — `exec`, `eval`, `compile`, dynamic import, `subprocess`, reflective `getattr`.
+- **Taint tracking** — the chains that matter: external input → code execution, and file/credential read → network call.
+- **MCP least privilege / tool poisoning** — undeclared or wildcard capabilities, hidden instructions and unicode deception in tool descriptions, description-behavior mismatch.
+
+Two cautions that travel with the taxonomy. **Static analysis does not cover runtime behavior**, non-English instruction text, image-based payloads, or compiled artifacts — a clean scan is evidence, not a guarantee. And **a scanner's LLM stage sends file contents to a provider**: on a client's private code that is an egress decision for the user to make, not a default to accept.
+
+The operational rules follow from the table: pin versions, re-audit the diff on update (the compromised-maintainer release is the realistic vector), prefer guidance-only installs over ones carrying hooks or servers, and treat any diff touching this surface as privileged — a human reviewer, like a change to CI credentials. `/skill-audit` is the procedure; `specialist-agent-surface` is the reviewer.
+
 ## Verification, not vibes
 
 - Reproduce the finding: an unauthenticated `curl` returning the data is the proof; reading code is a hypothesis.

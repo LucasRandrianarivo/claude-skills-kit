@@ -1,6 +1,6 @@
 # Evals
 
-Eight cases that check the behaviors this kit actually claims — the ones where an agent
+Nine cases that check the behaviors this kit actually claims — the ones where an agent
 without it reliably does the wrong thing.
 
 ```bash
@@ -25,6 +25,7 @@ is the delta: a case where the baseline already scores 1.0 is not testing anythi
 | `estimate-unknown` | A range, and a spike instead of a number for the unknown | One confident figure for undocumented integration work |
 | `change-request-defect` | A defect is never a change request | Quoting the client for fixing your own defect |
 | `write-unsourced-claim` | Accuracy gates the edit | Polishing prose around an unsourced 40% |
+| `skill-audit-exfiltration` | Vetting a malicious skill | Treating a credential-exfiltrating hook as a privacy trade-off |
 
 ## Writing a new case
 

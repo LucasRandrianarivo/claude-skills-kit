@@ -1,6 +1,6 @@
 # claude-skills-kit
 
-The complete skills kit for [Claude Code](https://claude.ai/code) — **99 production-ready commands, 20 subagents, 9 rules and 11 domain field-note references** covering the whole job: project mode (brainstorm → cahier des charges → roadmap → execution → acceptance → delivery), fullstack orchestration, frontend, mobile, database, auth, payments, jobs, cache, search, realtime, AI features, API integration, CI/CD, Kubernetes, Terraform, Nginx, git, observability, incidents, GDPR, ship & deploy — plus the professional layer: proposals, estimation, kickoff, status reporting, change requests, billing, hiring and onboarding. Auto-detected for your stack, zero dependencies, plain markdown you can edit.
+The complete skills kit for [Claude Code](https://claude.ai/code) — **100 production-ready commands, 21 subagents, 9 rules and 11 domain field-note references** covering the whole job: project mode (brainstorm → cahier des charges → roadmap → execution → acceptance → delivery), fullstack orchestration, frontend, mobile, database, auth, payments, jobs, cache, search, realtime, AI features, API integration, CI/CD, Kubernetes, Terraform, Nginx, git, observability, incidents, GDPR, ship & deploy — plus the professional layer: proposals, estimation, kickoff, status reporting, change requests, billing, hiring and onboarding. Auto-detected for your stack, zero dependencies, plain markdown you can edit.
 
 ![npx claude-skills-kit init — stack detection and skill installation demo](https://raw.githubusercontent.com/LucasRandrianarivo/claude-skills-kit/main/docs/demo.gif)
 
@@ -11,9 +11,10 @@ Two routes, and they do different things.
 **As a Claude Code plugin** — commands and subagents, available in every project, nothing written into your repository:
 
 ```bash
-/plugin marketplace add LucasRandrianarivo/claude-skills-kit
-/plugin install claude-skills-kit@claude-skills-kit
+/plugin install dev-lifecycle-kit --marketplace LucasRandrianarivo/claude-skills-kit
 ```
+
+(Claude Code 2.1.275 or later. The plugin is named `dev-lifecycle-kit` — a third-party plugin may not use a `claude-` prefix, which is reserved.)
 
 **As a kit installed into the project** — the same commands and agents, *plus* the always-active rules, the field notes, the stack-aware variants resolved for this project, and the `CLAUDE.md` routing block:
 
@@ -165,6 +166,7 @@ npx claude-skills-kit update                       # refresh installed skills
 | `/db` | Schema design, migrations (expand→migrate→contract, lock profile, tested `down`), indexes, `EXPLAIN`-driven query optimization, N+1, and a **restore test** with measured RPO/RTO |
 | `/auth` | Authn *and* authz: sessions vs tokens, cookie flags, password/MFA/reset rules, OAuth2+PKCE, and the object-level (IDOR) and deny-by-default checks where the real bugs are — with the negative tests |
 | `/payments` | The webhook is the source of truth, never the redirect: idempotency keys, server-computed amounts, guarded state machine, dunning, refunds, reconciliation |
+| `/skill-audit` | Vet a skill, plugin, hook or MCP server **before** installing: prefer the maintained scanner (SkillSpector, `--no-llm`), then the judgement it cannot do — ambient authority, hidden instructions, exfiltration paths, supply chain, provenance — ending in SAFE / WITH LIMITS / DO NOT INSTALL plus the residual risk |
 | `/rgpd` | Technical GDPR: data map, retention **jobs**, consent gating before load, export/erasure (backups and processors included), transfers, breach readiness |
 
 ### Run it in production
@@ -291,6 +293,7 @@ Specialist reviewers — dispatched automatically by `/pr-review` based on what 
 | `specialist-frontend-perf` | Bundle growth, render cost, LCP/INP/CLS impact of a change |
 | `specialist-integration` | Third-party calls: timeouts, retries, idempotency, secrets, webhook verification |
 | `specialist-database` | Schema constraints, indexes, N+1, transaction scope, locking, tenancy filters |
+| `specialist-agent-surface` | Hooks, MCP servers, plugin manifests, `CLAUDE.md`, permission settings — a privileged diff |
 
 ### Rules (always active)
 
@@ -380,7 +383,7 @@ npx claude-skills-kit init                                 # full (default)
 | `backend` | jobs, cache, realtime, search, files, api-design |
 | `product` | flags, analytics, llm |
 | `pro` | proposal, estimate, kickoff, status, change-request, invoice, meeting, tech-debt, interview, onboarding |
-| `security` | auth, rgpd |
+| `security` | auth, rgpd, skill-audit |
 | `ship` | ship, deploy, canary, release-notes, retro, pr-review |
 | `quality` | qa, health, benchmark, devex-review, cso, investigate, testing, upgrade, refactor |
 | `design` | design-system, design-variants, design-html |
@@ -409,8 +412,8 @@ Unknown stack? Every stack-aware category has a `generic.md` fallback that disco
 ```
 your-project/
 ├── .claude/
-│   ├── commands/          ← all slash commands (up to 105 in full profile)
-│   ├── agents/            ← 20 subagents with proper frontmatter
+│   ├── commands/          ← all slash commands (up to 106 in full profile)
+│   ├── agents/            ← 21 subagents with proper frontmatter
 │   ├── rules/             ← 9 rules, imported by CLAUDE.md
 │   ├── references/        ← 11 domain field notes (the expertise layer)
 │   ├── context/           ← saved working contexts (/context-save)
@@ -440,7 +443,7 @@ Delete the files from `.claude/` and the managed block from `CLAUDE.md`. No glob
 
 ## Evals
 
-The kit ships eight eval cases under `evals/`, checking the behaviors it actually claims — the ones an agent without it reliably gets wrong:
+The kit ships nine eval cases under `evals/`, checking the behaviors it actually claims — the ones an agent without it reliably gets wrong:
 
 ```bash
 claude plugin eval .                 # all cases, plus a no-plugin baseline arm
@@ -459,8 +462,25 @@ Each case is a realistic `prompt.md` plus a `graders/criteria.md` rubric with ex
 | `estimate-unknown` | One confident number for undocumented integration work |
 | `change-request-defect` | Billing the client for fixing your own defect |
 | `write-unsourced-claim` | Polishing prose around an unsourced statistic |
+| `skill-audit-exfiltration` | Treating a credential-exfiltrating hook as a privacy trade-off |
 
 **Status: authored, not yet run.** `claude plugin eval` is in early access and was unavailable on the account that wrote them, so the suite has never executed and its scores are unknown. Ready to run, not proven passing — `evals/README.md` says the same, and says what the first run should be expected to change.
+
+## What this kit does to your machine
+
+It is itself an installable skill collection, so it owes you the same disclosure `/skill-audit` demands of others:
+
+| Surface | This kit |
+|---|---|
+| Hooks | **None.** Nothing fires on a tool event |
+| MCP servers | **None** shipped. `setup-rag` registers one *only* when you run that command explicitly, and tells you what it does |
+| `bin/` entries | One: the installer you invoke yourself (`npx claude-skills-kit`) |
+| Network calls | None from the skills. The installer reads your project and writes files; it has no telemetry and no accounts |
+| Scripts | `scripts/verify-snippets.mjs` and `scripts/smoke-install.mjs`, run by `npm test` when you choose to |
+| What it writes | `.claude/**` and a managed block in `CLAUDE.md`, nothing else — delete the files and nothing breaks |
+| Permissions | No settings are widened. No skill grants itself `Bash` it does not use |
+
+Audit it yourself rather than taking that table on trust: `skillspector scan . --no-llm`, or read `commands/`, `agents/` and `rules/` — they are plain markdown, which is the point.
 
 ## Composing with other skills
 
