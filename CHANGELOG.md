@@ -1,5 +1,23 @@
 # Changelog
 
+## 3.8.0 — 2026-12-23
+
+Four skills for building with language models, where the kit had one generalist `/llm`.
+
+### Added
+- **`/agent`** — decides first whether the job needs an agent at all, then the harness: hosted runtime against your own loop, tool surface (start general, promote what must be gated), append-only history, limits the model can see, permissions that do not rest on the model behaving, MCP servers as a privilege surface.
+- **`/evals`** — cases from real failures, one property per grader, a baseline arm, repeated runs, saturated and broken cases named, errors separated from failures, cost stated before and after. Written from this kit's own first eval run and what it got wrong.
+- **`/model-migrate`** — request parameters that now error, prompt text written for older models (pressure language, step-by-step scaffolds, stale workarounds), harness code sized for older models, effort re-tuned per route; one group of changes at a time, each measured.
+- **`/llm-cost`** — cost and latency per completed task: profile first, free wins (caching and its silent invalidators, context hygiene, batch) before trade-offs (effort, then model).
+
+Wired into the `product` group, the routing table, the plugin hook, and four eval cases.
+
+### Measured
+With the kit 0.90–1.00, without 0.70–0.90, Δ +0.10 to +0.20. The cases are close to saturated, so this shows a small gain and no harm, not more. `/evals` first scored lower than the baseline on its own case and was corrected.
+
+### Not done
+No case exercises these skills on a real codebase, which is what they are for. The per-model facts in `/model-migrate` were checked against the Claude API documentation in December 2026 and will age; the skill says to read the migration guide for the exact target.
+
 ## 3.7.0 — 2026-12-23
 
 The eval suite ran for the first time, and the first honest number was that the kit added nothing. This release is what that measurement forced.

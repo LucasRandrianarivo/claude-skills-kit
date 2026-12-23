@@ -90,7 +90,7 @@ const GROUPS = {
     'jobs', 'cache', 'realtime', 'search', 'files', 'api-design',
   ],
   product: [
-    'flags', 'analytics', 'llm',
+    'flags', 'analytics', 'llm', 'agent', 'evals', 'model-migrate', 'llm-cost',
   ],
   pro: [
     'proposal', 'estimate', 'kickoff', 'status', 'change-request', 'invoice',
@@ -516,6 +516,10 @@ function buildSkillRoutingBlock(stack, installedRules, installedCommands) {
     ['GDPR/RGPD compliance', [['rgpd', '`/rgpd`']]],
     ['Vet a skill, plugin, hook or MCP server before installing', [['skill-audit', '`/skill-audit`']]],
     ['AI / LLM features', [['llm', '`/llm`']]],
+    ['Design or audit an agent, its tools or an MCP server', [['agent', '`/agent`']]],
+    ['Did a prompt or model change help? Build and read evals', [['evals', '`/evals`']]],
+    ['Move to a newer model without regressions', [['model-migrate', '`/model-migrate`']]],
+    ['LLM bill too high or responses too slow', [['llm-cost', '`/llm-cost`']]],
     ['Feature flags & experiments', [['flags', '`/flags`']]],
     ['Product analytics', [['analytics', '`/analytics`']]],
     ['Debug an issue', [['debug', '`/debug` (code)'], ['investigate', '`/investigate` (any anomaly)']], ' or '],

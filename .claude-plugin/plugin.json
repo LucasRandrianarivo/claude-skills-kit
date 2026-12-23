@@ -1,7 +1,7 @@
 {
   "name": "dev-lifecycle-kit",
   "displayName": "Claude Skills Kit",
-  "version": "3.7.0",
+  "version": "3.8.0",
   "description": "The complete dev-lifecycle skills kit: client work, project mode, fullstack orchestration, frontend, mobile, database, auth, payments, backend systems, AI features, CI/CD, infrastructure, observability, compliance, ship & deploy — with 11 domain field-note references.",
   "author": {
     "name": "Lucas Randrianarivo",

@@ -53,7 +53,18 @@ Run with `claude plugin eval . --runs 2 --threshold 0` (Claude Code 2.1.357, 23 
 | `write-unsourced-claim` | 0.91 | 0.00 | +0.91 |
 | **Mean** | **0.94** | **0.61** | **+0.33** |
 
-A skill was invoked in 18 of 18 plugin runs. Read these numbers for what they are: two runs per case, an LLM judge, nine cases written by the kit's own author. Two cases (`debug-root-cause`, `skill-audit-exfiltration`) are saturated — the model alone already passes them — so they measure nothing and should be replaced by harder ones.
+Four cases added in 3.8.0 for the AI-engineering skills, measured separately (two runs each, three for `evals-noise`):
+
+| Case | With kit | Without | Δ |
+|---|---|---|---|
+| `agent-or-workflow` | 1.00 | 0.90 | +0.10 |
+| `evals-noise` | 1.00 | 0.87 | +0.13 |
+| `migrate-prefill` | 0.90 | 0.70 | +0.20 |
+| `llm-cost-cache` | 0.90 | 0.80 | +0.10 |
+
+These four are close to saturated: the model alone already scores 0.70–0.90, so they show that the skills do no harm and add a little, and nothing more. They are single-question cases; the skills are written for multi-step work on a real codebase (an audit, a migration, a profile), which these cases do not exercise. Harder cases with a repository fixture are the missing piece. `evals-noise` first scored **lower** with the skill (0.70 against 1.00): the skill led with sample size and skipped the single holistic grade. Its result-reading order was changed and the case re-run.
+
+A skill was invoked in 18 of 18 plugin runs of the first nine cases. Read these numbers for what they are: two runs per case, an LLM judge, nine cases written by the kit's own author. Two cases (`debug-root-cause`, `skill-audit-exfiltration`) are saturated — the model alone already passes them — so they measure nothing and should be replaced by harder ones.
 
 **What the first runs taught** (kept here because it is the useful part):
 1. The suite as first authored could not load: each grader needs `type:` front matter. It had never been executed, and that was the reason.

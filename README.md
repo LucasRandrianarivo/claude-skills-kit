@@ -1,6 +1,6 @@
 # claude-skills-kit
 
-The complete skills kit for [Claude Code](https://claude.ai/code) — **100 production-ready commands, 21 subagents, 9 rules and 11 domain field-note references** covering the whole job: project mode (brainstorm → cahier des charges → roadmap → execution → acceptance → delivery), fullstack orchestration, frontend, mobile, database, auth, payments, jobs, cache, search, realtime, AI features, API integration, CI/CD, Kubernetes, Terraform, Nginx, git, observability, incidents, GDPR, ship & deploy — plus the professional layer: proposals, estimation, kickoff, status reporting, change requests, billing, hiring and onboarding. Auto-detected for your stack, zero dependencies, plain markdown you can edit.
+The complete skills kit for [Claude Code](https://claude.ai/code) — **104 production-ready commands, 21 subagents, 9 rules and 11 domain field-note references** covering the whole job: project mode (brainstorm → cahier des charges → roadmap → execution → acceptance → delivery), fullstack orchestration, frontend, mobile, database, auth, payments, jobs, cache, search, realtime, AI features, API integration, CI/CD, Kubernetes, Terraform, Nginx, git, observability, incidents, GDPR, ship & deploy — plus the professional layer: proposals, estimation, kickoff, status reporting, change requests, billing, hiring and onboarding. Auto-detected for your stack, zero dependencies, plain markdown you can edit.
 
 ![npx claude-skills-kit init — stack detection and skill installation demo](https://raw.githubusercontent.com/LucasRandrianarivo/claude-skills-kit/main/docs/demo.gif)
 
@@ -203,6 +203,10 @@ npx claude-skills-kit update                       # refresh installed skills
 | Command | What it does |
 |---|---|
 | `/llm` | AI features that hold up: structured output + validation, prompt injection as an architectural problem, **evals before prompt tuning**, cost/latency levers, degraded mode |
+| `/agent` | Whether it should be an agent at all, then the harness: hosted runtime vs own loop, tool surface, **append-only history**, visible limits, permissions that do not rest on the model behaving |
+| `/evals` | Evals that can tell better from worse: real cases, **one property per grader**, a baseline arm, repeated runs, saturated and broken cases named, cost stated before and after |
+| `/model-migrate` | Moving to a newer model: parameters that now error, **prompts written for older models**, harness assumptions, effort re-tuned per route — each group of changes measured |
+| `/llm-cost` | Cost and latency per completed task: profile first, free wins (caching, context hygiene, batch) before trade-offs (effort, then model), each kept only if quality held |
 | `/flags` | Flags with an owner and a removal date, safe defaults, deterministic bucketing, staged rollout, and experiments whose decision rule is written before the data arrives |
 | `/analytics` | A tracking plan that answers questions, one naming convention, server-side outcomes, anonymous→user aliasing, and no PII in properties |
 | `/architecture` | Boundaries and data ownership, sync vs async, a failure table per dependency, and ADRs for the one-way doors |
@@ -381,7 +385,7 @@ npx claude-skills-kit init                                 # full (default)
 | `platform` | nginx, docker, git, observability, incident, env, k8s, iac, cost + stack-aware cicd |
 | `data` | db, payments |
 | `backend` | jobs, cache, realtime, search, files, api-design |
-| `product` | flags, analytics, llm |
+| `product` | flags, analytics, llm, agent, evals, model-migrate, llm-cost |
 | `pro` | proposal, estimate, kickoff, status, change-request, invoice, meeting, tech-debt, interview, onboarding |
 | `security` | auth, rgpd, skill-audit |
 | `ship` | ship, deploy, canary, release-notes, retro, pr-review |
