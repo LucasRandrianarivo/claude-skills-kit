@@ -1,5 +1,5 @@
 ---
-description: Systematically QA a web app — exercise every page, form, and state; fix what breaks
+description: Systematically QA a web app — exercise every page, form, and state; fix what breaks. Use when the user wants a web app tested end to end, even if the skill is not named.
 argument-hint: "[url] [--report-only] [--quick|--exhaustive] [--regression] [scope hint]"
 ---
 

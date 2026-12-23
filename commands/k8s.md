@@ -1,5 +1,5 @@
 ---
-description: Kubernetes — probes, resources, rollouts without dropped requests, config/secrets, autoscaling, and debugging what broke
+description: Kubernetes — probes, resources, rollouts without dropped requests, config/secrets, autoscaling, and debugging what broke. Use when writing or debugging Kubernetes manifests, rollouts, probes or autoscaling, even if the skill is not named.
 argument-hint: "[--deploy <service>] [--audit] [--debug] [--scale]"
 ---
 

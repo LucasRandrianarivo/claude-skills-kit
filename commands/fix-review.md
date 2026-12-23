@@ -1,5 +1,5 @@
 ---
-description: Auto-fix all issues found by /review, then re-validate
+description: Auto-fix all issues found by /review, then re-validate. Use when review findings exist and must be fixed, even if the skill is not named.
 ---
 
 # /fix-review — Auto-Fix Code Review Issues

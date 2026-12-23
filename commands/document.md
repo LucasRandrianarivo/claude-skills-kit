@@ -1,5 +1,5 @@
 ---
-description: Generate missing documentation for a feature, module, or project using the Diátaxis framework
+description: Generate missing documentation for a feature, module, or project using the Diátaxis framework. Use when documentation is missing or the user asks for docs, a README or a guide, even if the skill is not named.
 argument-hint: "[feature | module | path]"
 ---
 

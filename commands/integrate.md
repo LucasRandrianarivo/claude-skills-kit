@@ -1,5 +1,5 @@
 ---
-description: Integrate any third-party API end-to-end — auth, typed client, retries, rate limits, secrets, tests, docs
+description: Integrate any third-party API end-to-end — auth, typed client, retries, rate limits, secrets, tests, docs. Use when connecting to a third-party API or SDK, even if the skill is not named.
 argument-hint: "<api name or docs url> <what you need from it> [--sandbox] [--no-sdk]"
 ---
 

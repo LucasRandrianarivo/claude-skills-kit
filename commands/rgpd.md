@@ -1,5 +1,5 @@
 ---
-description: GDPR/RGPD compliance in the codebase — data mapping, legal basis, consent, retention, subject rights, breach readiness
+description: GDPR/RGPD compliance in the codebase — data mapping, legal basis, consent, retention, subject rights, breach readiness. Use when handling personal data, consent, retention, or a GDPR request, even if the skill is not named.
 argument-hint: "[--audit] [--map] [--dsr <export|delete>] [--cookies]"
 ---
 

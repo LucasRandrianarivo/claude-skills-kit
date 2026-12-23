@@ -1,5 +1,5 @@
 ---
-description: Detect web performance regressions — baseline, compare with thresholds, blame the commit range
+description: Detect web performance regressions — baseline, compare with thresholds, blame the commit range. Use when the user suspects a performance regression or wants a before/after measurement, even if the skill is not named.
 argument-hint: "[url] [--baseline] [--quick] [--pages /a,/b] [--trend]"
 ---
 

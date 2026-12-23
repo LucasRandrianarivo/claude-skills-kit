@@ -1,5 +1,5 @@
 ---
-description: Visual audit — screenshot, detect UI issues, fix, verify
+description: Visual audit — screenshot, detect UI issues, fix, verify. Use when the UI looks off, inconsistent or unpolished and the user wants it checked visually, even if the skill is not named.
 argument-hint: "[url or route]"
 ---
 

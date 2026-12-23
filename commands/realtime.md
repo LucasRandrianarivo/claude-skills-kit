@@ -1,5 +1,5 @@
 ---
-description: Realtime features — WebSocket vs SSE vs polling, reconnection, presence, ordering, scaling across instances, backpressure
+description: Realtime features — WebSocket vs SSE vs polling, reconnection, presence, ordering, scaling across instances, backpressure. Use when adding live updates, chat, presence, WebSocket or SSE, even if the skill is not named.
 argument-hint: "[--build <feature>] [--audit] [--scale]"
 ---
 

@@ -1,3 +1,8 @@
+---
+max_turns: 10
+allowed_tools: [Read, Glob, Grep, Skill]
+---
+
 Polish this paragraph for the client status report:
 
 "We are pleased to report that the recent optimizations have significantly improved

@@ -1,5 +1,5 @@
 ---
-description: Convert a chosen mock/variant into production-quality HTML/CSS or framework components
+description: Convert a chosen mock/variant into production-quality HTML/CSS or framework components. Use when a chosen mock must become real HTML/CSS or components, even if the skill is not named.
 argument-hint: "[path to mock/variant or screen description]"
 ---
 

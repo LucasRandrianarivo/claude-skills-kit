@@ -1,5 +1,5 @@
 ---
-description: Deliver the project — handover package, documentation, runbook, access transfer, training, warranty and sign-off
+description: Deliver the project — handover package, documentation, runbook, access transfer, training, warranty and sign-off. Use when a project is being handed over to a client or another team, even if the skill is not named.
 argument-hint: "[--client] [--internal] [--handover]"
 ---
 

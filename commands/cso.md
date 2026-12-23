@@ -1,5 +1,5 @@
 ---
-description: Chief Security Officer mode — full-codebase security audit with a prioritized remediation plan
+description: Chief Security Officer mode — full-codebase security audit with a prioritized remediation plan. Use when the user asks for a security audit of the whole project, even if the skill is not named.
 argument-hint: "[--comprehensive] [--infra|--code|--supply-chain|--owasp] [--diff] [--sarif <path>]"
 ---
 

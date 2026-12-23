@@ -1,5 +1,5 @@
 ---
-description: Audit a skill, plugin, hook or MCP server before installing it — the agent surface is a privilege surface
+description: Audit a skill, plugin, hook or MCP server before installing it — the agent surface is a privilege surface. Use when about to install or trust a third-party skill, plugin, hook or MCP server, or the user pastes one for review, even if the skill is not named.
 argument-hint: "<path, repo or URL> [--scan] [--manual] [--ci]"
 ---
 

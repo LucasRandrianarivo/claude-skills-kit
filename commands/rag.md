@@ -1,5 +1,5 @@
 ---
-description: Use the shared local RAG — status, index documents, semantic search across projects
+description: Use the shared local RAG — status, index documents, semantic search across projects. Use when searching or indexing the shared local document store, even if the skill is not named.
 argument-hint: "[status|index <path> [collection]|search <query> [collection]|collections]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Live developer-experience audit — run the README, time clone-to-running, score DX with evidence
+description: Live developer-experience audit — run the README, time clone-to-running, score DX with evidence. Use when the user asks whether the project is easy to set up, or onboarding is painful, even if the skill is not named.
 argument-hint: "[docs-or-repo-url]"
 ---
 

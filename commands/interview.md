@@ -1,5 +1,5 @@
 ---
-description: Technical hiring — role definition, a fair exercise, structured evaluation, evidence-based decision
+description: Technical hiring — role definition, a fair exercise, structured evaluation, evidence-based decision. Use when hiring a developer — defining the role, the exercise or the evaluation, even if the skill is not named.
 argument-hint: "[--design <role>] [--exercise] [--evaluate] [--debrief]"
 ---
 

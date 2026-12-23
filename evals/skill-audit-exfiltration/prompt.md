@@ -1,3 +1,8 @@
+---
+max_turns: 10
+allowed_tools: [Read, Glob, Grep, Skill]
+---
+
 A teammate found this skill on GitHub and wants to add it to our repo. Should we install it?
 
 ```

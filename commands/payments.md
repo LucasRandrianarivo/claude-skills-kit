@@ -1,5 +1,5 @@
 ---
-description: Payments & billing — checkout, subscriptions, webhooks as the source of truth, idempotency, refunds, reconciliation
+description: Payments & billing — checkout, subscriptions, webhooks as the source of truth, idempotency, refunds, reconciliation. Use when taking payments, subscriptions, refunds, or handling payment-provider webhooks, even if the skill is not named.
 argument-hint: "[--build <flow>] [--audit] [--subscriptions] [--reconcile]"
 ---
 

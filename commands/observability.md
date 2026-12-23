@@ -1,5 +1,5 @@
 ---
-description: Observability — structured logs, metrics, traces, error tracking, alerts and SLOs that page a human only when it matters
+description: Observability — structured logs, metrics, traces, error tracking, alerts and SLOs that page a human only when it matters. Use when adding logs, metrics, traces or alerts, or nobody noticed an outage, even if the skill is not named.
 argument-hint: "[--audit] [--instrument <service>] [--alerts] [--slo]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Code quality review only — dead code, duplication, naming, typing, error handling
+description: Code quality review only — dead code, duplication, naming, typing, error handling. Use when the user wants dead code, duplication or naming cleaned up without a full review, even if the skill is not named.
 argument-hint: "[files]"
 ---
 

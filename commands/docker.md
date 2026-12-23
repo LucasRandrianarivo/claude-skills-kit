@@ -1,5 +1,5 @@
 ---
-description: Dockerfile & compose — multi-stage builds, small secure images, caching, compose for local dev, healthchecks
+description: Dockerfile & compose — multi-stage builds, small secure images, caching, compose for local dev, healthchecks. Use when writing or fixing a Dockerfile or compose file, or an image is too big or slow to build, even if the skill is not named.
 argument-hint: "[--audit] [--build] [--compose] [--optimize]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Cloud & infrastructure cost — attribute spend, find the waste, decide what to cut, and keep it from creeping back
+description: Cloud & infrastructure cost — attribute spend, find the waste, decide what to cut, and keep it from creeping back. Use when the cloud bill is too high, unexplained, or needs forecasting, even if the skill is not named.
 argument-hint: "[--audit] [--attribute] [--forecast] [--optimize]"
 ---
 

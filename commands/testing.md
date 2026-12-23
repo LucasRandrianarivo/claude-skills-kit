@@ -1,5 +1,5 @@
 ---
-description: Test strategy — decide what to test at which level, write the missing tests, kill flakes, make coverage mean something
+description: Test strategy — decide what to test at which level, write the missing tests, kill flakes, make coverage mean something. Use when tests are missing, flaky or slow, or the user asks what to test, even if the skill is not named.
 argument-hint: "[feature or path] [--strategy] [--missing] [--flake] [--e2e]"
 ---
 

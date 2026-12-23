@@ -1,5 +1,5 @@
 ---
-description: Restore a saved working context, re-verify its claims against the current repo, and resume
+description: Restore a saved working context, re-verify its claims against the current repo, and resume. Use when resuming earlier work at the start of a session, even if the skill is not named.
 argument-hint: "[slug or fragment]"
 ---
 

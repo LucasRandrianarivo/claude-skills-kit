@@ -18,7 +18,7 @@ An LLM call is a **non-deterministic, high-latency, priced-per-token network cal
 - **One job per call.** A prompt doing extraction + classification + writing fails at whichever part is hardest, and you can't tell which. Split, then compose.
 - **Put the instruction after the data** for long contexts, and keep the format specification adjacent to the output requirement.
 - **Few-shot examples beat adjectives.** "Be concise" is weak; two examples of the exact output shape are strong.
-- **Temperature 0 doesn't mean deterministic** (batching, model updates, and sampling implementation all vary). Version-pin the model and treat outputs as a distribution.
+- **Don't build on sampling knobs.** Temperature 0 was never deterministic (batching, model updates, sampling implementation), and recent frontier models reject `temperature`/`top_p`/`top_k` outright. Version-pin the model and treat outputs as a distribution.
 - **Long context degrades**: information in the middle is used less reliably than at the ends. Retrieve less, better — dumping 200 documents is worse than retrieving 5 relevant ones.
 
 ## Prompt injection — the security model
@@ -58,6 +58,21 @@ Retrieval helps when the answer exists in a corpus and must be current or privat
 - Log enough to explain a specific answer to a specific user later.
 - Personal data sent to a provider is a processor relationship: check the DPA, retention, and training-exclusion terms (`/rgpd`).
 - Have a fallback path when the provider is down or slow — a feature that only exists when a third party is healthy needs a degraded mode.
+
+## What moved in 2026 — habits that now break
+
+Checked against the Claude API documentation in December 2026; other providers moved the same way. Each line is a habit from older code that now fails, usually with a 400 and sometimes silently. Re-verify before relying on any of them (last section).
+
+- **Thinking is a dial, not a budget.** A fixed thinking-token budget is rejected on current models; reasoning is adaptive and the control is an *effort* level. The default effort differs per model, so set it explicitly and tune it per route — low effort on the best model often beats high effort on the previous one, at lower cost.
+- **You cannot turn thinking off everywhere.** Several current models refuse a "disabled" setting. To go faster or cheaper, lower the effort.
+- **Prefilling the assistant turn is gone.** Code that forced a format by starting the answer with `{` now errors. Use the provider's structured-output mode.
+- **Forcing a specific tool call is gone on the newest models.** Ask for the tool in the prompt, keep tool choice automatic, and mark the tool schema strict.
+- **Two new ways for a call to end.** A *refusal* stop reason (the request was declined by a safety classifier — HTTP 200, not an exception) and a *schema enforcement failed* stop reason (structured output never matched). Both must be handled before reading content; on the second, run none of the returned tool calls. A server-side fallback to another model exists for refusals and is opt-in.
+- **Reasoning blocks are bound to their conversation.** Editing, reordering or dropping earlier turns can invalidate them. Harnesses must be append-only: add a system note mid-conversation instead of rewriting history.
+- **Context is ~1M tokens, which changes the default, not the lesson.** "It fits" is not "it is used well" (see long-context degradation above), and the bill still scales with what you send.
+- **Long turns are normal.** A hard request can run for minutes: stream, show progress, and set timeouts for it. A request that would produce a very large output must be streamed or it times out at the HTTP layer.
+- **Count tokens with the provider's endpoint**, never a local tokenizer from another vendor — tokenizers changed between model generations and the same text can cost up to a third more.
+- **Agents no longer need a loop you host.** Providers offer hosted agent runtimes (loop, sandbox, schedule, memory). Before writing an agent loop, check whether the hosted one fits; before using it, check its data-retention terms.
 
 ## Where this gets decided wrong
 

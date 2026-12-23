@@ -1,5 +1,5 @@
 ---
-description: Estimation that survives contact with reality — decomposition, reference class, ranges, uncertainty, re-estimation
+description: Estimation that survives contact with reality — decomposition, reference class, ranges, uncertainty, re-estimation. Use when the user asks how long something will take, for a quote in days, or a deadline is being committed, even if the skill is not named.
 argument-hint: "<what to estimate> [--range] [--reference] [--reestimate]"
 ---
 

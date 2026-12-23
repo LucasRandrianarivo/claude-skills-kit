@@ -1,5 +1,5 @@
 ---
-description: LLM features in production — prompt & context design, structured output, evals, cost/latency, prompt injection, fallbacks
+description: LLM features in production — prompt & context design, structured output, evals, cost/latency, prompt injection, fallbacks. Use when building a feature that calls a language model — prompts, structured output, evals, cost, prompt injection, even if the skill is not named.
 argument-hint: "[--build <feature>] [--audit] [--evals] [--rag] [--cost]"
 ---
 

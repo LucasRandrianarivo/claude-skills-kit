@@ -1,5 +1,5 @@
 ---
-description: Write or edit the documents this kit produces — proposals, specs, reports, docs, release notes — and score them before they go out
+description: Write, edit, polish or proofread any prose that leaves the team — client reports, proposals, specs, docs, release notes, emails. Use whenever the user asks to polish, rewrite, tighten, improve or review a paragraph or document, even without naming this skill. Checks that claims and figures are sourced before fixing style
 argument-hint: "[file or subject] [--edit] [--score] [--register client|team|public]"
 ---
 

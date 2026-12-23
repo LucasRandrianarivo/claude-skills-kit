@@ -1,5 +1,5 @@
 ---
-description: Configuration & secrets — env vars per environment, validation at startup, secret storage and rotation, .env hygiene
+description: Configuration & secrets — env vars per environment, validation at startup, secret storage and rotation, .env hygiene. Use when configuration, environment variables or secrets are being added, leaked, or differ between environments, even if the skill is not named.
 argument-hint: "[--audit] [--add <VAR>] [--rotate <VAR>] [--sync]"
 ---
 

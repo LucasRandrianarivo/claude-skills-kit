@@ -1,5 +1,5 @@
 ---
-description: Readability review only — nesting, conditions, clarity, abstractions
+description: Readability review only — nesting, conditions, clarity, abstractions. Use when code is hard to read and should be simplified without changing behaviour, even if the skill is not named.
 argument-hint: "[files]"
 ---
 

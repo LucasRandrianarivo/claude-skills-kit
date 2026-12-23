@@ -1,5 +1,5 @@
 ---
-description: Project mode — run a whole project from idea to delivery through gated phases, with persistent state and the right skill at each step
+description: Project mode — run a whole project from idea to delivery through gated phases, with persistent state and the right skill at each step. Use when the user starts or resumes a whole project from idea to delivery, even if the skill is not named.
 argument-hint: "[start <name> | status | next | phase <n> | close]"
 ---
 

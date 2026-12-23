@@ -1,5 +1,5 @@
 ---
-description: Background jobs & queues — idempotency, retries, DLQ, scheduling, backpressure, poison messages, observability
+description: Background jobs & queues — idempotency, retries, DLQ, scheduling, backpressure, poison messages, observability. Use when work must run in the background, be scheduled or retried, or a queue misbehaves, even if the skill is not named.
 argument-hint: "[--build <job>] [--audit] [--schedule] [--dlq]"
 ---
 

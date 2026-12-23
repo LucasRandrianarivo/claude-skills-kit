@@ -1,5 +1,5 @@
 ---
-description: Designer's-eye plan review — UX flows, empty/loading/error states, UI consistency, accessibility
+description: Designer's-eye plan review — UX flows, empty/loading/error states, UI consistency, accessibility. Use when a plan needs a UX check, even if the skill is not named.
 argument-hint: "[plan file | issue number]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: System design — boundaries, data ownership, sync vs async, failure behavior, and the decisions that are hard to reverse
+description: System design — boundaries, data ownership, sync vs async, failure behavior, and the decisions that are hard to reverse. Use when the user asks how to structure a system, split services, choose sync vs async, or says it won't scale, even if the skill is not named.
 argument-hint: "<system or change> [--review] [--adr] [--diagram]"
 ---
 

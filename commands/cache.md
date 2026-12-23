@@ -1,5 +1,5 @@
 ---
-description: Caching strategy — what to cache where, invalidation, stampede protection, keys, TTL/SWR, CDN and correctness
+description: Caching strategy — what to cache where, invalidation, stampede protection, keys, TTL/SWR, CDN and correctness. Use when something is slow and caching is considered, or stale/leaked data appears after adding a cache or CDN, even if the skill is not named.
 argument-hint: "[--design] [--audit] [--invalidate <resource>]"
 ---
 

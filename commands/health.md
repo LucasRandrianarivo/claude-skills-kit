@@ -1,5 +1,5 @@
 ---
-description: Code quality dashboard — hotspots, coverage, deps, debt, dead files, lint; graded with trends
+description: Code quality dashboard — hotspots, coverage, deps, debt, dead files, lint; graded with trends. Use when the user asks about the overall state or quality of the codebase, even if the skill is not named.
 ---
 
 # /health — Code Quality Dashboard

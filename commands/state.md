@@ -1,5 +1,5 @@
 ---
-description: Frontend state architecture — audit or design the server/client state split, caching, invalidation and forms
+description: Frontend state architecture — audit or design the server/client state split, caching, invalidation and forms. Use when frontend state is tangled, duplicated or out of sync with the server, even if the skill is not named.
 argument-hint: "[feature or module] [--design] [--report-only]"
 ---
 

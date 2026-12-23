@@ -1,5 +1,5 @@
 ---
-description: Design your own public/partner API — resources, errors, pagination, versioning, rate limits, auth, docs and DX
+description: Design your own public/partner API — resources, errors, pagination, versioning, rate limits, auth, docs and DX. Use when designing or reviewing endpoints, error formats, pagination or versioning of an API you own, even if the skill is not named.
 argument-hint: "[--design <surface>] [--review] [--rest|--graphql] [--docs]"
 ---
 

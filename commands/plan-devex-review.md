@@ -1,5 +1,5 @@
 ---
-description: Developer-experience plan review — API ergonomics, onboarding cost, error messages, docs impact
+description: Developer-experience plan review — API ergonomics, onboarding cost, error messages, docs impact. Use when a plan needs a developer-experience check, even if the skill is not named.
 argument-hint: "[plan file | issue number]"
 ---
 

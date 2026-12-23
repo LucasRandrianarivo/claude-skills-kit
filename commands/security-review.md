@@ -1,5 +1,5 @@
 ---
-description: Security audit of changed code — auth, validation, injection, data protection
+description: Security audit of changed code — auth, validation, injection, data protection. Use when the user asks whether changed code is secure, even if the skill is not named.
 argument-hint: "[files]"
 ---
 

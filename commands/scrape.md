@@ -1,5 +1,5 @@
 ---
-description: Pull structured data from a web page — curl first, Playwright for JS pages; JSON/CSV/markdown out
+description: Pull structured data from a web page — curl first, Playwright for JS pages; JSON/CSV/markdown out. Use when the user wants data extracted from a web page, even if the skill is not named.
 argument-hint: "<what to scrape> [--format json|csv|md] [--out file]"
 ---
 

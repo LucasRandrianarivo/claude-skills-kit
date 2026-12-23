@@ -1,5 +1,5 @@
 ---
-description: Find and evaluate the public/open APIs that can serve a need — capability, pricing, limits, auth, freshness, ToS — with a scored recommendation
+description: Find and evaluate the public/open APIs that can serve a need — capability, pricing, limits, auth, freshness, ToS — with a scored recommendation. Use when the user needs an external API or data source and has not chosen one, even if the skill is not named.
 argument-hint: "<what you need> [--free-only] [--self-host] [--top N]"
 ---
 

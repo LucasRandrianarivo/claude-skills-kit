@@ -1,5 +1,5 @@
 ---
-description: Write the cahier des charges / requirements spec — scope, functional & technical requirements, acceptance criteria, deliverables, budget
+description: Write the cahier des charges / requirements spec — scope, functional & technical requirements, acceptance criteria, deliverables, budget. Use when the user needs a requirements document or cahier des charges for a project, even if the skill is not named.
 argument-hint: "<project or feature> [--light] [--client] [--from-brainstorm]"
 ---
 

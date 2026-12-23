@@ -1,5 +1,5 @@
 ---
-description: Architecture Decision Records — create, list, supersede, and promote decisions into docs/adr/
+description: Architecture Decision Records — create, list, supersede, and promote decisions into docs/adr/. Use when a significant technical decision is made, questioned or needs recording, even if the skill is not named.
 argument-hint: "[new <title>|list|show <n>|status <n> <state>|from-decisions|index]"
 ---
 

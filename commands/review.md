@@ -1,5 +1,5 @@
 ---
-description: Full 4-phase code review — quality, readability, architecture, security
+description: Full 4-phase code review — quality, readability, architecture, security. Use when the user asks for a code review of current changes, even if the skill is not named.
 argument-hint: "[files] [--last] [--branch]"
 ---
 

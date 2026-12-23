@@ -1,5 +1,5 @@
 ---
-description: Incident response — triage, mitigate, communicate, then a blameless postmortem with real action items
+description: Incident response — triage, mitigate, communicate, then a blameless postmortem with real action items. Use when production is down or degraded, or a postmortem is needed, even if the skill is not named.
 argument-hint: "<what is broken> [--postmortem] [--sev 1|2|3]"
 ---
 

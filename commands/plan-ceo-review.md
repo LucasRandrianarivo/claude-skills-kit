@@ -1,5 +1,5 @@
 ---
-description: Founder-mode review of a plan — right thing to build, scope vs impact, cut list, one-way doors
+description: Founder-mode review of a plan — right thing to build, scope vs impact, cut list, one-way doors. Use when a plan needs a scope and value check, even if the skill is not named.
 argument-hint: "[plan file | issue number]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Project kickoff — stakeholders, decision-maker, accesses, cadence, definition of done, risks, the first-week checklist
+description: Project kickoff — stakeholders, decision-maker, accesses, cadence, definition of done, risks, the first-week checklist. Use when a new client project is starting, even if the skill is not named.
 argument-hint: "<project> [--internal] [--client]"
 ---
 

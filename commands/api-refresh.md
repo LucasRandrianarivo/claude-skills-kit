@@ -1,5 +1,5 @@
 ---
-description: Keep every integration current — inventory APIs/SDKs in use, detect version drift, deprecations and breaking changes, produce a migration plan
+description: Keep every integration current — inventory APIs/SDKs in use, detect version drift, deprecations and breaking changes, produce a migration plan. Use when dependencies or third-party APIs may be outdated, deprecated, or a vendor announces a breaking change, even if the skill is not named.
 argument-hint: "[vendor] [--inventory] [--check] [--plan] [--apply]"
 ---
 

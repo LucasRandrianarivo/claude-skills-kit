@@ -1,5 +1,5 @@
 ---
-description: Feature flags & experiments — rollout, kill switches, targeting, A/B tests, and paying down flag debt
+description: Feature flags & experiments — rollout, kill switches, targeting, A/B tests, and paying down flag debt. Use when a feature must be rolled out gradually, hidden, A/B tested, or old flags cleaned up, even if the skill is not named.
 argument-hint: "[--add <flag>] [--audit] [--experiment] [--cleanup]"
 ---
 

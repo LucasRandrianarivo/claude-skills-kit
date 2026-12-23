@@ -1,5 +1,30 @@
 # Changelog
 
+## 3.7.0 — 2026-12-23
+
+The eval suite ran for the first time, and the first honest number was that the kit added nothing. This release is what that measurement forced.
+
+### Fixed — the eval suite could not load
+Every grader file lacked the `type:` front matter the runner requires, so the suite described as "ready to run" since 3.5.0 would have failed on its first case. Nobody could have known: it had never been executed.
+
+### Changed — graders measure one thing each
+Rubrics were lists of four to six requirements judged as a block, so a correct answer missing one point scored zero in both arms. Each requirement is now its own weighted grader, plus a `tool_used: Skill` indicator that shows whether the plugin fired at all.
+
+### Changed — all 100 descriptions say when to use the skill
+The description is the only text the model reads when deciding to invoke a skill. Ours named the topic; they now end with the situation that should trigger them ("Use when a query is slow… even if the skill is not named"). Measured effect: mean Δ from −0.11 to +0.16.
+
+### Added — `SessionStart` hook for plugin mode
+`rules/` is not a plugin component, so users who installed the plugin never received the always-on `evidence` and `expertise` rules or the routing table — only users of the npm installer did. `hooks/hooks.json` and `hooks-handlers/session-start.mjs` inject a 174-word version at session start. The handler reads nothing and calls nothing. Measured effect: mean Δ from +0.16 to **+0.33**, skills firing in 18 of 18 runs instead of 10.
+
+### Changed — `references/llm.md`
+New section "What moved in 2026 — habits that now break": thinking budgets replaced by effort levels, thinking that cannot be disabled, assistant prefill and forced tool choice removed on current models, the refusal and schema-enforcement stop reasons, append-only history, long turns, provider-side token counting, hosted agent runtimes. Checked against the Claude API documentation in December 2026.
+
+### Changed — `/db`
+Reports every defect of the query shape it sees, not only the dominant one.
+
+### Not done
+Two eval cases are saturated and should be replaced. Results rest on two runs per case. The hook was exercised through the eval runner, not in an interactive session. SkillSpector has still not been run against this kit.
+
 ## 3.6.0 — 2026-11-26
 
 The agent surface, from NVIDIA's SkillSpector taxonomy: a coding agent's own configuration is a privilege surface, and this kit had guidance about it but no procedure.

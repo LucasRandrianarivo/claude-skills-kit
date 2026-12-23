@@ -1,5 +1,5 @@
 ---
-description: Transactional email & push — deliverability (SPF/DKIM/DMARC), templates, preferences, retries, and not becoming spam
+description: Transactional email & push — deliverability (SPF/DKIM/DMARC), templates, preferences, retries, and not becoming spam. Use when sending email or push notifications, or emails land in spam, even if the skill is not named.
 argument-hint: "[--email] [--push] [--audit] [--deliverability]"
 ---
 

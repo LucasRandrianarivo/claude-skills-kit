@@ -1,5 +1,5 @@
 ---
-description: Engineering retrospective — what shipped, churned, and broke; themes and top 3 process improvements
+description: Engineering retrospective — what shipped, churned, and broke; themes and top 3 process improvements. Use when the user wants a retrospective on recent work, even if the skill is not named.
 argument-hint: "[--week | --sprint | <since-date>]"
 ---
 

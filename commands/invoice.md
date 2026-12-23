@@ -1,5 +1,5 @@
 ---
-description: Prepare billing — milestone or time-based statement, reconciled against the contract, with unbilled work surfaced
+description: Prepare billing — milestone or time-based statement, reconciled against the contract, with unbilled work surfaced. Use when preparing a client invoice or checking what is billable, even if the skill is not named.
 argument-hint: "[--milestone <n>] [--period <month>] [--recap]"
 ---
 

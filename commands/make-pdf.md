@@ -1,5 +1,5 @@
 ---
-description: Convert markdown to a publication-quality PDF with proper print CSS, then verify nothing was lost
+description: Convert markdown to a publication-quality PDF with proper print CSS, then verify nothing was lost. Use when the user wants a PDF from markdown, even if the skill is not named.
 argument-hint: "<file.md> [output.pdf] [--toc] [--watermark <text>]"
 ---
 

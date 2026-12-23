@@ -1,5 +1,5 @@
 ---
-description: Eng-manager review of a plan — feasibility, hidden complexity, migration/rollback, tests, risks
+description: Eng-manager review of a plan — feasibility, hidden complexity, migration/rollback, tests, risks. Use when a plan needs a feasibility and risk check, even if the skill is not named.
 argument-hint: "[plan file | issue number]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Structured brainstorming — diverge, challenge, converge; produces scored options and a decision, not a list of ideas
+description: Structured brainstorming — diverge, challenge, converge; produces scored options and a decision, not a list of ideas. Use when the user is exploring options or ideas and has not converged, even if the skill is not named.
 argument-hint: "<problem or opportunity> [--options N] [--quick]"
 ---
 

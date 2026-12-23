@@ -1,5 +1,5 @@
 ---
-description: Onboard a developer onto a codebase — first-day setup, a guided first change, the map, and the 30-day plan
+description: Onboard a developer onto a codebase — first-day setup, a guided first change, the map, and the 30-day plan. Use when a developer joins a codebase, even if the skill is not named.
 argument-hint: "[--prepare] [--first-task] [--map] [--as-newcomer]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: List, search, log, and explain project decisions recorded in .claude/decisions.jsonl
+description: List, search, log, and explain project decisions recorded in .claude/decisions.jsonl. Use when the user asks why something was decided or wants a decision logged, even if the skill is not named.
 argument-hint: "[--search <term>] [--log \"<decision>\"] [--why <term>]"
 ---
 

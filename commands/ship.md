@@ -1,5 +1,5 @@
 ---
-description: Full ship workflow — sync base, test gate, adversarial self-review, version bump, changelog, PR
+description: Full ship workflow — sync base, test gate, adversarial self-review, version bump, changelog, PR. Use when the work is done and must be turned into a tested, versioned pull request, even if the skill is not named.
 argument-hint: "[--no-pr] [--draft]"
 ---
 

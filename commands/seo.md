@@ -1,5 +1,5 @@
 ---
-description: Technical SEO — indexability, metadata, structured data, sitemaps, canonicals, i18n signals, Core Web Vitals link
+description: Technical SEO — indexability, metadata, structured data, sitemaps, canonicals, i18n signals, Core Web Vitals link. Use when pages are not indexed or rank poorly, or metadata and sitemaps are needed, even if the skill is not named.
 argument-hint: "[url or route] [--audit] [--fix] [--sitemap]"
 ---
 

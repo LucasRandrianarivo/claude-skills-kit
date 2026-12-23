@@ -1,5 +1,5 @@
 ---
-description: Run all four plan reviews sequentially with auto-decisions, producing one consolidated revised plan
+description: Run all four plan reviews sequentially with auto-decisions, producing one consolidated revised plan. Use when the user wants a plan reviewed from every angle in one pass, even if the skill is not named.
 argument-hint: "[--interactive] [plan file | issue number]"
 ---
 

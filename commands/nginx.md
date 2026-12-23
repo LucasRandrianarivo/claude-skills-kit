@@ -1,5 +1,5 @@
 ---
-description: Nginx configuration — reverse proxy, TLS, caching, compression, security headers, rate limiting, SPA/SSR routing
+description: Nginx configuration — reverse proxy, TLS, caching, compression, security headers, rate limiting, SPA/SSR routing. Use when writing or fixing an nginx config, reverse proxy, TLS or headers, even if the skill is not named.
 argument-hint: "[--audit] [--proxy <upstream>] [--spa] [--ssr] [--tls]"
 ---
 

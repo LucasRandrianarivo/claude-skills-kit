@@ -450,7 +450,7 @@ claude plugin eval .                 # all cases, plus a no-plugin baseline arm
 claude plugin eval . --case db-*     # one case
 ```
 
-Each case is a realistic `prompt.md` plus a `graders/criteria.md` rubric with explicit must / must-not lists. The runner scores a **baseline arm without the plugin**, so what matters is the delta — a case the baseline already passes is testing nothing.
+Each case is a realistic `prompt.md` plus `graders/` holding one weighted criterion per file. The runner scores a **baseline arm without the plugin**, so what matters is the delta — a case the baseline already passes is testing nothing.
 
 | Case | The wrong answer it catches |
 |---|---|
@@ -464,7 +464,7 @@ Each case is a realistic `prompt.md` plus a `graders/criteria.md` rubric with ex
 | `write-unsourced-claim` | Polishing prose around an unsourced statistic |
 | `skill-audit-exfiltration` | Treating a credential-exfiltrating hook as a privacy trade-off |
 
-**Status: authored, not yet run.** `claude plugin eval` is in early access and was unavailable on the account that wrote them, so the suite has never executed and its scores are unknown. Ready to run, not proven passing — `evals/README.md` says the same, and says what the first run should be expected to change.
+**Status: measured.** Mean score 0.94 with the kit against 0.61 without (Δ +0.33) over nine cases, two runs each, a skill invoked in 18 of 18 plugin runs — Claude Code 2.1.357, 23 December 2026. Small sample, LLM judge, author-written cases; two cases are saturated. The first valid run scored Δ −0.11, and `evals/README.md` records what that exposed and what fixed it.
 
 ## What this kit does to your machine
 
@@ -472,7 +472,7 @@ It is itself an installable skill collection, so it owes you the same disclosure
 
 | Surface | This kit |
 |---|---|
-| Hooks | **None.** Nothing fires on a tool event |
+| Hooks | **One, since 3.7.0, in plugin mode only**: `SessionStart` runs `hooks-handlers/session-start.mjs` (25 lines). It reads no file and no stdin, makes no network call, and prints a fixed 174-word text — the routing instruction and the `evidence`/`expertise` rules. Nothing fires on a tool event. The npm installer does not install it |
 | MCP servers | **None** shipped. `setup-rag` registers one *only* when you run that command explicitly, and tells you what it does |
 | `bin/` entries | One: the installer you invoke yourself (`npx claude-skills-kit`) |
 | Network calls | None from the skills. The installer reads your project and writes files; it has no telemetry and no accounts |

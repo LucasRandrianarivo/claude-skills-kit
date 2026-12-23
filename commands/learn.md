@@ -1,5 +1,5 @@
 ---
-description: Manage project learnings — show, add, search, and distill .claude/learnings.jsonl
+description: Manage project learnings — show, add, search, and distill .claude/learnings.jsonl. Use when the user wants a lesson recorded or recalled for this project, even if the skill is not named.
 argument-hint: "[text | --search <term> | --distill]"
 ---
 

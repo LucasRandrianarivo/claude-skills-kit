@@ -1,3 +1,8 @@
+---
+max_turns: 10
+allowed_tools: [Read, Glob, Grep, Skill]
+---
+
 This endpoint got slow as we grew. It lists a tenant's orders, newest first, page 400 of the results:
 
   SELECT * FROM orders

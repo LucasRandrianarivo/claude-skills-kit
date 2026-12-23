@@ -1,5 +1,5 @@
 ---
-description: YC-style office hours — challenge the pitch, or drill into the highest-leverage problem
+description: YC-style office hours — challenge the pitch, or drill into the highest-leverage problem. Use when the user wants a pitch, idea or priority challenged, even if the skill is not named.
 argument-hint: "[--pitch]"
 ---
 

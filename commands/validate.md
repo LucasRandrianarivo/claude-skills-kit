@@ -1,5 +1,5 @@
 ---
-description: Acceptance / recette — validate the delivery against the CDC requirement by requirement, with a defect grid and a sign-off verdict
+description: Acceptance / recette — validate the delivery against the CDC requirement by requirement, with a defect grid and a sign-off verdict. Use when a delivery must be accepted against its requirements (recette), even if the skill is not named.
 argument-hint: "[phase or milestone] [--uat] [--regression] [--report-only]"
 ---
 

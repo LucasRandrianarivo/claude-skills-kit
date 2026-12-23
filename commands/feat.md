@@ -1,5 +1,5 @@
 ---
-description: Full feature orchestration — analysis, clarification, plan, code, tests, review
+description: Full feature orchestration — analysis, clarification, plan, code, tests, review. Use when the user asks to build a new feature end to end, even if the skill is not named.
 argument-hint: "<feature description>"
 ---
 

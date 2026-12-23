@@ -1,5 +1,5 @@
 ---
-description: Database work — schema design, migrations, indexes, query optimization, backup/restore, seeding
+description: Database work — schema design, migrations, indexes, query optimization, backup/restore, seeding. Use when a query is slow, a table or index must be designed, a migration is risky, or pagination degrades as data grows, even if the skill is not named.
 argument-hint: "[--schema <feature>] [--migrate] [--optimize] [--audit] [--backup]"
 ---
 
@@ -64,9 +64,10 @@ Output the design as DDL (or the ORM schema) plus the index list, and state the 
 
 1. Find the real offenders: the engine's slow-query log, `pg_stat_statements`, the ORM's query log in a dev run, or APM traces. **Never optimize a query nobody runs.**
 2. `EXPLAIN (ANALYZE, BUFFERS)` before touching anything. Read it: sequential scan on a large table, nested loop over a big set, sort spilling to disk, estimated vs actual rows off by orders of magnitude (stale statistics).
-3. Fix in this order: **query shape** (unnecessary joins, `SELECT *`, missing `LIMIT`, OFFSET pagination on deep pages → keyset pagination) → **index** (composite in the right column order: equality first, then range; covering index to avoid the heap fetch; partial index for a filtered subset) → **schema** (denormalize only with a measured reason) → **cache** (last, because a cache over a bad query hides it).
-4. **N+1**: the classic ORM failure. Find it by counting queries in a request, not by reading code; fix with eager loading/joins, and add a test that asserts the query count.
-5. Re-run `EXPLAIN ANALYZE` and report before/after timings. An index that doesn't change the plan gets dropped — every index costs write throughput.
+3. Name every defect of the query shape you can see, not only the dominant one — a `SELECT *` on a list path is reported even when pagination or the index is the real cause.
+4. Fix in this order: **query shape** (unnecessary joins, `SELECT *`, missing `LIMIT`, OFFSET pagination on deep pages → keyset pagination) → **index** (composite in the right column order: equality first, then range; covering index to avoid the heap fetch; partial index for a filtered subset) → **schema** (denormalize only with a measured reason) → **cache** (last, because a cache over a bad query hides it).
+5. **N+1**: the classic ORM failure. Find it by counting queries in a request, not by reading code; fix with eager loading/joins, and add a test that asserts the query count.
+6. Re-run `EXPLAIN ANALYZE` and report before/after timings. An index that doesn't change the plan gets dropped — every index costs write throughput.
 
 ## Phase 5 (`--audit`): Full review
 

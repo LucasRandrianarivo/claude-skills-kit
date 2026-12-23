@@ -1,5 +1,5 @@
 ---
-description: Build the roadmap — phases, milestones, dependencies, sequencing, capacity and risk, with a dated plan you can defend
+description: Build the roadmap — phases, milestones, dependencies, sequencing, capacity and risk, with a dated plan you can defend. Use when the user needs a dated plan of phases and milestones, even if the skill is not named.
 argument-hint: "[from cdc|scratch] [--weeks N] [--team N] [--quarters]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Authentication & authorization — sessions vs tokens, OAuth/OIDC, password & MFA handling, RBAC/ABAC, revocation
+description: Authentication & authorization — sessions vs tokens, OAuth/OIDC, password & MFA handling, RBAC/ABAC, revocation. Use when adding or reviewing login, sessions, tokens, permissions, or any endpoint that returns a resource by id (object-level access), even if the skill is not named.
 argument-hint: "[--build] [--audit] [--oauth <provider>] [--rbac]"
 ---
 

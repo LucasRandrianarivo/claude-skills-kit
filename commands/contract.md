@@ -1,5 +1,5 @@
 ---
-description: Define, freeze, generate and enforce the API contract between layers — OpenAPI/GraphQL/typed schemas
+description: Define, freeze, generate and enforce the API contract between layers — OpenAPI/GraphQL/typed schemas. Use when frontend and backend must agree on an API shape, or drift between them caused a bug, even if the skill is not named.
 argument-hint: "<feature or endpoint> [--from-code] [--generate] [--check]"
 ---
 

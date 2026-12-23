@@ -1,5 +1,5 @@
 ---
-description: Large-scale refactoring — seams, characterization tests, strangler fig, mechanical steps that never break behavior
+description: Large-scale refactoring — seams, characterization tests, strangler fig, mechanical steps that never break behavior. Use when a large restructuring must happen without breaking behaviour, even if the skill is not named.
 argument-hint: "<target> [--plan] [--extract] [--strangler]"
 ---
 

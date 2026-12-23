@@ -1,5 +1,5 @@
 ---
-description: Client/stakeholder status report — what shipped, what's next, budget & schedule health, blockers, decisions needed
+description: Client/stakeholder status report — what shipped, what's next, budget & schedule health, blockers, decisions needed. Use when the user must report progress to a client or stakeholder, even if the skill is not named.
 argument-hint: "[weekly|milestone] [--internal] [--red]"
 ---
 

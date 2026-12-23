@@ -1,5 +1,5 @@
 ---
-description: Build or harden inbound webhooks — signature verification, idempotency, replay, ordering, retries, observability
+description: Build or harden inbound webhooks — signature verification, idempotency, replay, ordering, retries, observability. Use when receiving webhooks from a provider, or events are duplicated, lost or forged, even if the skill is not named.
 argument-hint: "<vendor or endpoint> [--audit] [--vendor stripe|github|gitlab|...]"
 ---
 

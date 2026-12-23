@@ -1,5 +1,5 @@
 ---
-description: Major version & framework migrations — assess, sequence, codemod, verify; one dependency at a time
+description: Major version & framework migrations — assess, sequence, codemod, verify; one dependency at a time. Use when upgrading a framework, runtime or major dependency version, even if the skill is not named.
 argument-hint: "<dependency or framework> [--assess] [--plan] [--apply] [--all]"
 ---
 

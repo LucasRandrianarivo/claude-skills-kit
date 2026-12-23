@@ -1,5 +1,5 @@
 ---
-description: Responsive audit and fix — 320px→4K, fluid type/space, container queries, touch targets, real-device checks
+description: Responsive audit and fix — 320px→4K, fluid type/space, container queries, touch targets, real-device checks. Use when a layout breaks on mobile or some screen size, even if the skill is not named.
 argument-hint: "[route or component] [--report-only] [--widths 320,768,1440]"
 ---
 

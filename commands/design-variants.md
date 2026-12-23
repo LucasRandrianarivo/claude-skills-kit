@@ -1,5 +1,5 @@
 ---
-description: Generate N genuinely different HTML design variants, compare side-by-side, converge on one
+description: Generate N genuinely different HTML design variants, compare side-by-side, converge on one. Use when the user wants to see several design directions before choosing, even if the skill is not named.
 argument-hint: "[target page/component] [--count N]"
 ---
 

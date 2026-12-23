@@ -1,5 +1,5 @@
 ---
-description: Core Web Vitals & bundle budget — measure LCP/INP/CLS, find the real cause, fix, re-measure
+description: Core Web Vitals & bundle budget — measure LCP/INP/CLS, find the real cause, fix, re-measure. Use when a page is slow to load or interact, or Core Web Vitals are poor, even if the skill is not named.
 argument-hint: "[route] [--budget] [--compare <ref>] [--report-only]"
 ---
 

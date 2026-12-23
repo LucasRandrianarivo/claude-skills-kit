@@ -1,5 +1,5 @@
 ---
-description: Meetings that produce decisions — agenda, facilitation, written record, decisions and actions with owners
+description: Meetings that produce decisions — agenda, facilitation, written record, decisions and actions with owners. Use when preparing, running or writing up a meeting, even if the skill is not named.
 argument-hint: "[prepare|record|followup] <subject>"
 ---
 

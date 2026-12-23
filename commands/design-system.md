@@ -1,5 +1,5 @@
 ---
-description: Design consultation — propose a complete design system, preview it in HTML, write tokens
+description: Design consultation — propose a complete design system, preview it in HTML, write tokens. Use when the user wants a visual identity, design tokens, colours or typography defined, even if the skill is not named.
 argument-hint: "[product description or 'update']"
 ---
 

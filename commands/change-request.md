@@ -1,5 +1,5 @@
 ---
-description: Scope change (avenant) — qualify, quantify, price, present options, get written approval before any work
+description: Scope change (avenant) — qualify, quantify, price, present options, get written approval before any work. Use when a client asks for something new or different mid-project, or disputes whether an item is a bug or a change, even if the skill is not named.
 argument-hint: "<the request> [--quick] [--log]"
 ---
 

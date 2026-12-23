@@ -1,5 +1,5 @@
 ---
-description: Commercial proposal / devis — scope, options, pricing model, assumptions, exclusions, terms, validity
+description: Commercial proposal / devis — scope, options, pricing model, assumptions, exclusions, terms, validity. Use when the user needs a quote, devis or commercial proposal, even if the skill is not named.
 argument-hint: "<client or project> [--fixed|--tm|--retainer] [--options N]"
 ---
 

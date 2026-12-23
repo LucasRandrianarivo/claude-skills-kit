@@ -1,5 +1,5 @@
 ---
-description: Search — engine choice, indexing pipeline, relevance, typos, facets, permissions, and measuring result quality
+description: Search — engine choice, indexing pipeline, relevance, typos, facets, permissions, and measuring result quality. Use when adding or fixing search — relevance, typos, facets, permissions, even if the skill is not named.
 argument-hint: "[--design] [--audit] [--relevance] [--reindex]"
 ---
 

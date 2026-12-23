@@ -1,5 +1,5 @@
 ---
-description: Contract-first fullstack feature — DB → API → client built by parallel agents against one frozen contract, with gates
+description: Contract-first fullstack feature — DB → API → client built by parallel agents against one frozen contract, with gates. Use when a feature spans database, API and UI and should be built against one contract, even if the skill is not named.
 argument-hint: "<feature description> [--layers db,api,web,mobile] [--no-parallel]"
 ---
 

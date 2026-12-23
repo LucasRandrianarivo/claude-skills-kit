@@ -1,5 +1,5 @@
 ---
-description: Turn a description or code into a validated Mermaid diagram; --excalidraw adds an editable scene
+description: Turn a description or code into a validated Mermaid diagram; --excalidraw adds an editable scene. Use when the user asks for a diagram, flowchart, sequence or architecture drawing, even if the skill is not named.
 argument-hint: "[--excalidraw] <what to diagram>"
 ---
 

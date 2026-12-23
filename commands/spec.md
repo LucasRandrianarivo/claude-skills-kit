@@ -1,5 +1,5 @@
 ---
-description: Turn vague intent into a precise, executable spec; optionally file it as a GitHub issue
+description: Turn vague intent into a precise, executable spec; optionally file it as a GitHub issue. Use when a request is vague and must become a precise spec or issue, even if the skill is not named.
 argument-hint: "[--audit] [--no-dedupe] [--no-issue] <rough description>"
 ---
 

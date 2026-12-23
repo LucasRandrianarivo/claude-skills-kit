@@ -1,5 +1,5 @@
 ---
-description: Git operations done safely — branch hygiene, conflict resolution, history rewrite, bisect, recovery, hooks, GitHub/GitLab flows
+description: Git operations done safely — branch hygiene, conflict resolution, history rewrite, bisect, recovery, hooks, GitHub/GitLab flows. Use when a git operation is risky or went wrong — conflicts, lost commits, rebase, force-push, bisect, even if the skill is not named.
 argument-hint: "<what you need: conflict | clean-history | bisect | recover | branch | undo>"
 ---
 

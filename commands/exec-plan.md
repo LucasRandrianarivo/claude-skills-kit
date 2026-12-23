@@ -1,5 +1,5 @@
 ---
-description: Turn a phase into an executable step-by-step plan — tasks, order, owners, gates, done criteria, verification
+description: Turn a phase into an executable step-by-step plan — tasks, order, owners, gates, done criteria, verification. Use when a phase or feature must be broken into ordered tasks, even if the skill is not named.
 argument-hint: "<phase or milestone> [--sprint] [--tickets] [--assign]"
 ---
 

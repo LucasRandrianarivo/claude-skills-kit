@@ -1,5 +1,5 @@
 ---
-description: Save the session's working context to .claude/context/ so a future session can resume without loss
+description: Save the session's working context to .claude/context/ so a future session can resume without loss. Use when the session is ending or context must be handed over, even if the skill is not named.
 argument-hint: "[title]"
 ---
 

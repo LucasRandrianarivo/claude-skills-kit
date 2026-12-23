@@ -1,5 +1,5 @@
 ---
-description: Product analytics — tracking plan, event taxonomy, identity, implementation, privacy, and metrics people trust
+description: Product analytics — tracking plan, event taxonomy, identity, implementation, privacy, and metrics people trust. Use when the user wants to track events, build a funnel, add an analytics SDK or doubts a metric, even if the skill is not named.
 argument-hint: "[--plan] [--implement <event>] [--audit] [--funnel <flow>]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Root-cause investigation for any anomaly — evidence before hypotheses, cheapest test first
+description: Root-cause investigation for any anomaly — evidence before hypotheses, cheapest test first. Use when something behaves unexpectedly and the cause is unknown, even if the skill is not named.
 argument-hint: "<anomaly description>"
 ---
 

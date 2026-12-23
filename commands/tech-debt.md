@@ -1,5 +1,5 @@
 ---
-description: Technical debt — inventory it, cost it in business terms, prioritize, and negotiate the time to fix it
+description: Technical debt — inventory it, cost it in business terms, prioritize, and negotiate the time to fix it. Use when the user wants to list, prioritise or justify paying down technical debt, even if the skill is not named.
 argument-hint: "[--inventory] [--cost] [--pitch] [--plan]"
 ---
 

@@ -1,5 +1,5 @@
 ---
-description: Controlled multi-agent execution of a large task — decompose into a DAG, dispatch in waves, verify, merge, with gates and a budget
+description: Controlled multi-agent execution of a large task — decompose into a DAG, dispatch in waves, verify, merge, with gates and a budget. Use when a task is too large for one pass and must be split across agents, even if the skill is not named.
 argument-hint: "<task> [--waves N] [--max-agents N] [--dry-run] [--sequential]"
 ---
 

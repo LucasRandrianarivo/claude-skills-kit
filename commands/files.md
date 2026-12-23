@@ -1,5 +1,5 @@
 ---
-description: File uploads & media — presigned direct upload, validation, storage layout, image/video pipeline, CDN delivery, lifecycle
+description: File uploads & media — presigned direct upload, validation, storage layout, image/video pipeline, CDN delivery, lifecycle. Use when users upload files or images, or storage and media delivery must be designed, even if the skill is not named.
 argument-hint: "[--build] [--audit] [--images] [--private]"
 ---
 

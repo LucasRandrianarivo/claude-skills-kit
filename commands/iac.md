@@ -1,5 +1,5 @@
 ---
-description: Infrastructure as code — Terraform/OpenTofu/Pulumi: state, plan review, modules, drift, secrets, safe applies
+description: "Infrastructure as code — Terraform/OpenTofu/Pulumi: state, plan review, modules, drift, secrets, safe applies. Use when writing or reviewing Terraform, OpenTofu or Pulumi, or infrastructure drifted, even if the skill is not named."
 argument-hint: "[--plan] [--audit] [--module <name>] [--import]"
 ---
 

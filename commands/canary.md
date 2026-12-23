@@ -1,5 +1,5 @@
 ---
-description: Post-deploy canary — poll health endpoints, compare against baseline, report PASS/DEGRADED/FAIL
+description: Post-deploy canary — poll health endpoints, compare against baseline, report PASS/DEGRADED/FAIL. Use when a deploy just happened and its health must be verified, even if the skill is not named.
 argument-hint: "[url] [--duration 10m] [--baseline] [--quick] [--pages /,/dashboard]"
 ---
 

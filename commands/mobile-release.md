@@ -1,5 +1,5 @@
 ---
-description: Ship a mobile app to the stores — versioning, signing, builds, store metadata, staged rollout, OTA updates, rollback
+description: Ship a mobile app to the stores — versioning, signing, builds, store metadata, staged rollout, OTA updates, rollback. Use when publishing or updating an iOS/Android app, even if the skill is not named.
 argument-hint: "[--platform ios|android|both] [--track internal|beta|production] [--ota]"
 ---
 

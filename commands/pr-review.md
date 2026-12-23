@@ -1,5 +1,5 @@
 ---
-description: Review a PR before landing — dispatch specialist agents by diff, merge into a ship/block verdict
+description: Review a PR before landing — dispatch specialist agents by diff, merge into a ship/block verdict. Use when the user asks to review a pull request or a branch before merge, even if the skill is not named.
 argument-hint: "[<number|url>] [--all-specialists] [--<specialist>]"
 ---
 

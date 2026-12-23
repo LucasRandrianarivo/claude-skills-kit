@@ -1,5 +1,5 @@
 ---
-description: Run /ship, then deploy via the project's detected deploy mechanism, then verify with /canary
+description: Run /ship, then deploy via the project's detected deploy mechanism, then verify with /canary. Use when the user says deploy, release to production, or push it live, even if the skill is not named.
 argument-hint: "[--no-ship] [url]"
 ---
 

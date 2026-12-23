@@ -1,5 +1,5 @@
 ---
-description: Generate release notes from undocumented merged changes and sync README/docs to what shipped
+description: Generate release notes from undocumented merged changes and sync README/docs to what shipped. Use when changes shipped and need release notes, even if the skill is not named.
 argument-hint: "[--since <tag|date>] [--notes-only]"
 ---
 

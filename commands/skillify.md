@@ -1,5 +1,5 @@
 ---
-description: Codify the last successful workflow from this conversation into a reusable command
+description: Codify the last successful workflow from this conversation into a reusable command. Use when the user wants the workflow just completed turned into a reusable command, even if the skill is not named.
 argument-hint: "[name for the new command]"
 ---
 
