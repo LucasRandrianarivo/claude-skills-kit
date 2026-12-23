@@ -1,0 +1,5 @@
+Examples:
+"I was charged twice for my March invoice" -> billing
+"The app crashes when I open settings" -> bug
+"How do I export my data?" -> how-to
+"Please delete my account and all my data" -> privacy

@@ -1,0 +1,8 @@
+[
+ {"ticket": "I was charged twice for my March invoice", "label": "billing"},
+ {"ticket": "The app crashes when I open settings", "label": "bug"},
+ {"ticket": "How do I export my data?", "label": "how-to"},
+ {"ticket": "Please delete my account and all my data", "label": "privacy"},
+ {"ticket": "Refund not received after 10 days", "label": "billing"},
+ {"ticket": "Cannot log in after password reset", "label": "bug"}
+]

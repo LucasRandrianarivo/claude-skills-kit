@@ -10,7 +10,7 @@
       "name": "dev-lifecycle-kit",
       "source": "./",
       "description": "98 commands, 20 subagents and 11 domain field-note references covering the whole job: proposals and estimation, project mode, fullstack orchestration, frontend, mobile, database, auth, payments, backend systems, AI features, CI/CD, Kubernetes, observability, GDPR, ship and deploy.",
-      "version": "3.8.0",
+      "version": "3.8.1",
       "author": {
         "name": "Lucas Randrianarivo"
       },

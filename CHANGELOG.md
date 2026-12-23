@@ -1,5 +1,16 @@
 # Changelog
 
+## 3.8.1 — 2026-12-23
+
+### Added — four repository eval cases
+`repo-agent-harness`, `repo-eval-audit`, `repo-model-migrate`, `repo-llm-cost`: each ships a small fixture repository with seven to nine planted defects and a prompt that states a symptom only. They run with `--scaffold`; the scaffold script copies the fixture and nothing else.
+
+### Measured — and the result is not flattering
+With the kit 0.78–1.00, without 0.69–0.93, Δ 0.00 to +0.13 over two runs. On code-reading analysis, the four AI-engineering skills added in 3.8.0 do not measurably beat the model alone. The kit's measured gains are on behaviour (sourcing a claim, refusing to bill a defect, object-level access), not on knowledge. `evals/README.md` says so in the same words.
+
+### Fixed
+Three graders bundled "names the defect" with "gives the detailed remedy". Reduced to one property each; not re-run.
+
 ## 3.8.0 — 2026-12-23
 
 Four skills for building with language models, where the kit had one generalist `/llm`.
